@@ -10,7 +10,7 @@ ledgers that balance, and architecture that is planned before it is built.
 <br/>
 
 <a href="https://www.linkedin.com/in/rezahashemian"><img src="https://img.shields.io/badge/LinkedIn-1f2328?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@learnbytes"><img src="https://img.shields.io/badge/YouTube-1f2328?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
+<a href="https://www.youtube.com/channel/UCgKmhlK0op1gDHmkLdjb1NQ"><img src="https://img.shields.io/badge/YouTube-1f2328?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
 <a href="https://t.me/rezauplink"><img src="https://img.shields.io/badge/Telegram-1f2328?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
 <a href="https://instagram.com/rezauplink"><img src="https://img.shields.io/badge/Instagram-1f2328?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 <a href="https://gitlab.com/reza-hashemian"><img src="https://img.shields.io/badge/GitLab-1f2328?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab" /></a>
@@ -28,7 +28,7 @@ write desktop tools in Python, Rust and Dart.
 
 - 🎓 M.Sc. candidate in Artificial Intelligence (expected 2027) — Islamic Azad University, Isfahan (Khorasgan); B.Sc. in Computer Networks
 - 🏆 1st place, National Information Technology Olympiad, held by Iran's Ministry of Science
-- 🎥 Teaching programming on [Learn Bytes](https://www.youtube.com/@learnbytes)
+- 🎥 Teaching programming on [YouTube](https://www.youtube.com/channel/UCgKmhlK0op1gDHmkLdjb1NQ)
 
 ## Experience
 
