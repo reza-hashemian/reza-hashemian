@@ -2,10 +2,10 @@
 
 # Reza Hashemian
 
-**Backend Engineer · Python & Django · M.Sc. in Artificial Intelligence**
+**Lead Backend Engineer · Commerce & Financial Systems · Python & Django**
 
-I design backend systems that stay correct under load — clean service boundaries,<br/>
-money that always balances, and data models built for billions of rows.
+I design the backends behind complex businesses — clear service boundaries,<br/>
+ledgers that balance, and architecture that is planned before it is built.
 
 <br/>
 
@@ -21,13 +21,13 @@ money that always balances, and data models built for billions of rows.
 
 ## About
 
-I am a backend engineer based in Isfahan, Iran. I lead the backend at Noqrina, where Django is
+I am a backend engineer based in Isfahan, Iran. I have spent the last three years at Noqrina, where I lead the backend and Django is
 my primary framework; around it I build
 distributed systems with message queues, search engines and caching layers, and in my own time I
 write desktop tools in Python, Rust and Dart.
 
-- 🎓 M.Sc. in Artificial Intelligence — Islamic Azad University, Isfahan (Khorasgan); B.Sc. in Computer Networks
-- 🏆 1st place, National Information Technology Olympiad
+- 🎓 M.Sc. candidate in Artificial Intelligence (expected 2027) — Islamic Azad University, Isfahan (Khorasgan); B.Sc. in Computer Networks
+- 🏆 1st place, National Information Technology Olympiad, held by Iran's Ministry of Science
 - 🎥 Teaching programming on [Learn Bytes](https://www.youtube.com/@learnbytes)
 
 ## Experience
@@ -35,13 +35,13 @@ write desktop tools in Python, Rust and Dart.
 ### Lead Backend Engineer at Noqrina
 
 I lead the backend of Noqrina's multi-seller commerce platform and own its architecture and
-technical design. The platform covers an online marketplace, in-store point of sale, settlement,
+technical design. The platform is in development, ahead of its production launch. It covers an online marketplace, in-store point of sale, settlement,
 double-entry accounting, CRM, HR and manufacturing — one codebase, run as independent services.
 
 | | |
 | --- | --- |
 | **Architecture** | 15+ Django apps acting as microservices, each on its own PostgreSQL database; they talk only through RabbitMQ events with a transactional outbox and idempotent consumers |
-| **Scale** | Partitioned ledgers and running-balance snapshots instead of summing history; a nightly health engine detects and repairs drift |
+| **Data design** | Partitioned ledgers and running-balance snapshots instead of summing history; a nightly health engine detects and repairs drift |
 | **Finance** | Double-entry accounting with Jalali fiscal years, period locks, cost centers and year-end closing; seller settlement with held and released balances |
 | **Delivery** | Typesense search, Varnish for public APIs, Redis for private ones, Celery workers, MinIO storage, Docker |
 | **Quality** | 350k+ lines of Python covered by 6,500+ tests |
@@ -103,5 +103,5 @@ double-entry accounting, CRM, HR and manufacturing — one codebase, run as inde
 <br/>
 
 <div align="center">
-  <sub>Open to backend engineering roles and collaboration · Reach me on <a href="https://www.linkedin.com/in/rezahashemian">LinkedIn</a> or <a href="https://t.me/rezauplink">Telegram</a></sub>
+  <sub>Available for a small number of serious backend and architecture projects · Reach me on <a href="https://www.linkedin.com/in/rezahashemian">LinkedIn</a> or <a href="https://t.me/rezauplink">Telegram</a></sub>
 </div>
